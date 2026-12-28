@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="WPS Office 2026 logo" width="96"></p>
 <h1 align="center">WPS Office 2026</h1>
 <p align="center">One Windows installer that puts a word processor, spreadsheets, slides and a PDF tool behind a single ribbon, with Office file formats and a free tier</p>
-<p align="center"><b>WPS Office 2026 12.2.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>WPS Office 2026 12.2.0 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-12.2.0-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -18,35 +20,35 @@ Each editor gets its own tab, so a report and the spreadsheet feeding it can sit
 
 ## Screenshots
 
-![WPS Writer window with the ribbon, a document open and the WPS Office menu](screenshots/wps_writer.png)
+![WPS Writer window with the ribbon, a document open and the WPS Office menu](screenshots/wps-office-2026-2.png)
 
-![WPS Presentation slide editor with the slide list on the left and the formatting toolbar](screenshots/wps_presentation.png)
+![WPS Presentation slide editor with the slide list on the left and the formatting toolbar](screenshots/wps-office-2026-1.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Writer:** Word processing with styles, track changes, comments, mail merge, footnotes, tables of contents and a document compare view.
-
 - **Spreadsheets:** Tables with formulas, pivot tables, conditional formatting, charts, data filters and a compatibility checker for functions that differ from Excel.
-
 - **Presentation:** Slide editor with master layouts, transitions, speaker notes, presenter view and export to video.
-
 - **PDF tool:** Open, annotate and fill PDFs, convert to Word or Excel, merge, split, compress and add signatures from the same window.
-
 - **Office formats:** DOCX, XLSX and PPTX open and save by default, with legacy .doc, .xls and .ppt supported for older archives.
-
 - **Tabs for documents:** Documents open as tabs inside the app window, and files can also be split into separate windows per screen.
-
 - **WPS AI:** Assistants for writing, spreadsheet formulas, slide generation and PDF summaries, billed by a quota that refreshes monthly.
-
 - **Templates and fonts:** A template gallery for resumes, invoices, reports and slides, plus font packs for documents imported from other systems.
-
 - **Cloud and sync:** Optional cloud storage syncs documents between the Windows client, mobile apps and the web editor, with a set of shared-link permissions.
 
-## How it works
+## What's new in 12.2.0
+
+- **Writer**
+- **Spreadsheets**
+- **Presentation**
+- **PDF tool**
+
+## How to install
 
 1. Press the download button on this page and save the WPS Office installer for Windows from the landing page.
 2. Run the setup, choose the folder and the file associations you want, and let it finish; the installer registers the four editors together.
@@ -132,6 +134,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: wps office 2026 · wps office 2026 free download · wps office 2026 full version · wps office 2026 offline installer · wps office 2026 windows 11 · wps office 2026 windows 10 · wps office 2026 setup · wps office 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
