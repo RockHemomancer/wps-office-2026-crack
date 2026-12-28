@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="WPS Office 2026 logo" width="96"></p>
 <h1 align="center">WPS Office 2026</h1>
 <p align="center">One Windows installer that puts a word processor, spreadsheets, slides and a PDF tool behind a single ribbon, with Office file formats and a free tier</p>
+<p align="center"><b>WPS Office 2026 12.2.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -115,6 +116,14 @@ The PDF tool reads, annotates and fills forms for free, and converts to Word or 
 The standard installer runs on ARM devices under emulation; there is no separate ARM64 build in this release.
 
 </details>
+
+<details>
+<summary>Where can I download WPS Office 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the WPS Office 2026 12.2.0 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: wps office 2026 free download, wps office 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
