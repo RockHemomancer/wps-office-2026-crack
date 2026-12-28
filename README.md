@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_wps-office-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 WPS Office 2026 is Kingsoft's desktop suite for Windows. Version 12.2.0 installs as a single application that holds four editors: Writer for text documents, Spreadsheets for tables, Presentation for slides and a PDF tool for reading, editing and converting. The ribbon layout follows the one people already know from Word, Excel and PowerPoint, and the default file formats are .docx, .xlsx and .pptx, so documents pass between the two suites without conversion.
@@ -25,7 +25,7 @@ Each editor gets its own tab, so a report and the spreadsheet feeding it can sit
 ![WPS Presentation slide editor with the slide list on the left and the formatting toolbar](screenshots/wps-office-2026-1.png)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_wps-office-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -132,7 +132,7 @@ Use the download button on this page — it opens the WPS Office 2026 12.2.0 off
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_wps-office-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
