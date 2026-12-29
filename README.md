@@ -30,7 +30,6 @@ Each editor gets its own tab, so a report and the spreadsheet feeding it can sit
 
 ## Features
 
-
 - **Writer:** Word processing with styles, track changes, comments, mail merge, footnotes, tables of contents and a document compare view.
 - **Spreadsheets:** Tables with formulas, pivot tables, conditional formatting, charts, data filters and a compatibility checker for functions that differ from Excel.
 - **Presentation:** Slide editor with master layouts, transitions, speaker notes, presenter view and export to video.
@@ -126,7 +125,6 @@ Use the download button on this page — it opens the WPS Office 2026 12.2.0 off
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -134,9 +132,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_wps-office-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: wps office 2026 · wps office 2026 free download · wps office 2026 full version · wps office 2026 offline installer · wps office 2026 windows 11 · wps office 2026 windows 10 · wps office 2026 setup · wps office 2026 x64*
 
 ## Credits
 
