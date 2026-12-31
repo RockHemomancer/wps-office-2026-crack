@@ -1,7 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="WPS Office 2026 logo" width="96"></p>
 <h1 align="center">WPS Office 2026</h1>
 <p align="center">One Windows installer that puts a word processor, spreadsheets, slides and a PDF tool behind a single ribbon, with Office file formats and a free tier</p>
-<p align="center"><b>WPS Office 2026 12.2.0 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
+<p align="center"><b>WPS Office 2026 12.2.0 — free download for Windows 10/11 (full version crack, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
