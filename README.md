@@ -1,5 +1,5 @@
 <p align="center"><img src="screenshots/logo.png" alt="WPS Office 2026 logo" width="96"></p>
-<h1 align="center">WPS Office 2026</h1>
+<h1 align="center">WPS Office 2026 for Windows 10 and 11 — Installer, file formats and PDF tools</h1>
 <p align="center">One Windows installer that puts a word processor, spreadsheets, slides and a PDF tool behind a single ribbon, with Office file formats and a free tier</p>
 <p align="center"><b>WPS Office 2026 12.2.0 — free download for Windows 10/11 (full version crack, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
@@ -9,6 +9,8 @@
 </p>
 
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
+<p align="center"><b>Official download page:</b> <a href="https://www.wps.com/download/">wps.com/download</a></p>
 
 <p align="center">
   <a href="https://software-expert.cv/download_wps-office-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -49,7 +51,7 @@ Each editor gets its own tab, so a report and the spreadsheet feeding it can sit
 
 ## How to install
 
-1. Press the download button on this page and save the WPS Office installer for Windows from the landing page.
+1. Open the official download page and save the WPS Office installer for Windows from the landing page.
 2. Run the setup, choose the folder and the file associations you want, and let it finish; the installer registers the four editors together.
 3. Start WPS Office and pick Writer, Spreadsheets, Presentation or PDF from the home screen, or double-click a document in Explorer.
 4. Open or create a file, then work from the ribbon tabs. The tabs for other modules stay in the same window, so switching between them keeps the current file open.
@@ -121,7 +123,21 @@ The standard installer runs on ARM devices under emulation; there is no separate
 <details>
 <summary>Where can I download WPS Office 2026 for Windows 11/10?</summary>
 
-Use the download button on this page — it opens the WPS Office 2026 12.2.0 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: wps office 2026 free download, wps office 2026 download for Windows.
+The official wps.com download page offers the 12.2.0 Windows setup for the free and premium tiers. Download from there, check the edition features and install. Install steps and screenshots are in this guide.
+
+</details>
+
+<details>
+<summary>Do I need a WPS account to edit local files?</summary>
+
+No. You can create and edit local DOCX, XLSX and PPTX files in guest mode. An account is only needed for cloud sync, templates and the AI features; skip sign-in if you do not need them.
+
+</details>
+
+<details>
+<summary>How do I stop WPS from opening PDFs by default?</summary>
+
+In Settings → File Association, untick PDF (or press clear all) so the system keeps your preferred PDF app, then you can open PDFs from WPS via File → Open.
 
 </details>
 
